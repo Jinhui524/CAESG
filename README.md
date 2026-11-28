@@ -27,7 +27,7 @@ Open `results/receipt/Receipt/summary.csv` for fold scores and their average. Th
 
 ## Main Experiment
 
-The paper evaluates eight logs. For each dataset ID below, the trainer expects `dataset/<ID>.csv`, except for `Helpdesk`, which reads `Helpdesk_normalized.csv`. Each preset uses `case`, `concept:name` and `time:timestamp` as required fields. Additional event attributes are listed in `caesg/config.py`.
+The paper evaluates eight logs. For each dataset ID below, the trainer expects `dataset/<ID>.csv`. Each preset uses `case`, `concept:name` and `time:timestamp` as required fields. Additional event attributes are listed in `caesg/config.py`.
 
 | Event logs | Dataset IDs |
 | --- | --- |
